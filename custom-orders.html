@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom Orders | Knotique</title>
+<meta name="description" content="Order a handmade crochet piece made just for you.">
+<meta name="theme-color" content="#f0f0e5">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Knotique">
+<meta property="og:title" content="Custom Orders | Knotique">
+<meta property="og:description" content="Order a handmade crochet piece made just for you.">
+<meta property="og:url" content="https://jhensalazarperez-lgtm.github.io/Knotique/custom-orders.html">
+<meta property="og:image" content="https://jhensalazarperez-lgtm.github.io/Knotique/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="font-inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className+=" js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"><div class="wrap"><a class="logo" href="index.html" aria-label="Knotique home"><img src="logo.png" alt="Knotique" width="100" height="71"></a><button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="custom-orders.html" aria-current="page">Custom Orders</a><a href="about-contact.html">About and Contact</a></nav></div></header>
+<main id="main">
+<section>
+<div class="wrap"><h1 class="script">Custom Orders</h1><p class="lead">Tell us what you'd like. Choose from the shop or describe something new, and we'll crochet it to order.</p>
+<div class="cols">
+<div><form id="order-form" data-form="Knotique order">
+<h2 id="order-title">Ready to order?</h2>
+<label>Your name<input type="text" name="name" required maxlength="80" autocomplete="name"></label>
+<label>Messenger name or phone number<input type="text" name="contact" required maxlength="80" autocomplete="tel"></label>
+<div class="two"><label>Quantity<input type="number" name="qty" min="1" max="99" value="1" inputmode="numeric" required></label><label>Email (optional)<input type="email" name="email" autocomplete="email"></label></div>
+<label>What would you like?<input type="text" id="item" name="item" required maxlength="120" placeholder="e.g. Crochet 1, or a custom bouquet"></label>
+<div class="two"><label>Colors<input type="text" name="colors" maxlength="80" placeholder="e.g. pink and cream"></label><label>Size<input type="text" name="size" maxlength="60" placeholder="e.g. small, medium"></label></div>
+<label>Details<textarea name="details" maxlength="400" rows="4" placeholder="Reference photo link, name or letter, delivery address..."></textarea></label>
+<button class="btn" type="submit">Get My Receipt</button>
+<p class="note" id="order-note" role="status"></p>
+</form>
+<div id="receipt" class="receipt" hidden>
+<h3>Your receipt is ready</h3>
+<ol class="rsteps"><li>Download your receipt.</li><li>Email it to <strong data-email></strong> and attach the image.</li><li>We'll reply to confirm your order and share payment details.</li></ol>
+<img id="receipt-img" alt="Your order receipt" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="720" height="900">
+<div class="actions"><a id="dl" class="btn" href="#">Download receipt</a><a id="mailto" class="btn alt" href="#">Open email</a><button type="button" id="copy-mail" class="btn alt">Copy email address</button></div>
+<p class="note" id="copy-note" role="status"></p>
+<p class="note">On iPhone: touch and hold the receipt picture, then tap Save to Photos.</p>
+<button type="button" id="edit" class="linkbtn">Edit my order</button>
+</div></div>
+<div class="about"><h2>How custom orders work</h2>
+<ol class="steps" style="grid-template-columns:1fr;margin-top:1.2rem">
+<li class="reveal"><h3>Tell us your idea</h3><p>Fill in the form and download your receipt.</p></li>
+<li class="reveal" style="--i:1"><h3>Email us your receipt</h3><p>Send it to our email so we can confirm the colors, size, price, and timing.</p></li>
+<li class="reveal" style="--i:2"><h3>We crochet it for you</h3><p>Your piece is made by hand and sent to you when it's ready.</p></li>
+</ol></div>
+</div></div>
+</section>
+</main>
+<footer id="site-footer"><div class="wrap"><div><img src="logo.png" alt="Knotique" width="110" height="78"><p>Handmade crochet, made with love.</p></div>
+<div><h3>Menu</h3><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="custom-orders.html">Custom Orders</a><a href="about-contact.html">About and Contact</a></div>
+<div><h3>Shop</h3><a href="shop.html#flowers">Flowers</a><a href="shop.html#keychains">Keychains</a><a href="shop.html#ribbons">Ribbons</a><a href="shop.html#wallets">Wallets</a><a href="shop.html#bags">Bags</a></div>
+<div><h3>Contact</h3><a data-link="messenger" hidden>Messenger</a><a data-link="instagram" hidden>Instagram</a><a data-link="tiktok" hidden>TikTok</a><a data-link="email" href="mailto:jhensalazarperez@gmail.com">Email</a></div>
+<small>&copy; <span data-year>2026</span> Knotique. All rights reserved.</small></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
